@@ -47,12 +47,12 @@ Total: **6,781** lines of code across **56** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 1 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-05 | 1 | 0 | 4 | 0 | 0 | 0 |
-| last180d | 2026-06-07 | 1 | 6 | 10 | 0 | 3 | 0 |
-| 360d | 2025-12-09 | 1 | 15 | 12 | 0 | 3 | 0 |
-| last720d | 2024-12-14 | 4 | 19 | 26 | 6 | 11 | 60 |
+| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-06 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-06 | 1 | 0 | 4 | 0 | 0 | 0 |
+| last180d | 2026-06-08 | 1 | 6 | 10 | 0 | 3 | 0 |
+| 360d | 2025-12-10 | 1 | 15 | 12 | 0 | 3 | 0 |
+| last720d | 2024-12-15 | 4 | 19 | 26 | 6 | 11 | 60 |
 
 ## Release assets
 
@@ -63,6 +63,16 @@ Total: **6,781** lines of code across **56** files in the top 5 languages.
 | [patch-hub-x86_64-unknown-linux-musl.tar.xz](https://github.com/kworkflow/patch-hub/releases/download/v0.1.7/patch-hub-x86_64-unknown-linux-musl.tar.xz) | 7.9 MiB | `native/linux/x64/musl` |
 | [patch-hub-x86_64-unknown-linux-musl.tar.xz.sha256](https://github.com/kworkflow/patch-hub/releases/download/v0.1.7/patch-hub-x86_64-unknown-linux-musl.tar.xz.sha256) | 109 B | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **9** distros on [repology.org](https://repology.org/project/patch-hub). **9** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.1.7` | ✅ latest |
+| Debian 14 | `0.1.7` | ✅ latest |
+| Ubuntu 26.04 LTS | `0.1.7` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for patch-hub lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `patch-hub` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -72,4 +82,4 @@ Install metadata for patch-hub lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:14:18Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:23:52Z._
