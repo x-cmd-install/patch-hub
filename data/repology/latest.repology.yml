@@ -1,3 +1,43 @@
+- repo: raspbian_testing
+  subrepo: main
+  srcname: patch-hub
+  binnames:
+    - patch-hub
+  visiblename: patch-hub
+  version: 0.1.7
+  origversion: 0.1.7-3
+  status: newest
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - carl.keinath@gmail.com
+  categories:
+    - utils
+- repo: aur
+  srcname: patch-hub-bin
+  binname: patch-hub-bin
+  visiblename: patch-hub-bin
+  version: 0.1.7
+  origversion: 0.1.7-1
+  status: newest
+  summary: TUI for working with Linux kernel patches archived on lore.kernel.org
+  maintainers:
+    - ahp@aur
+  licenses:
+    - GPL-2.0-only
+- repo: ubuntu_26_04
+  subrepo: resolute/universe
+  srcname: patch-hub
+  binnames:
+    - patch-hub
+  visiblename: patch-hub
+  version: 0.1.7
+  origversion: 0.1.7-1
+  status: newest
+  maintainers:
+    - pkg-rust-maintainers@alioth-lists.debian.net
+    - carl.keinath@gmail.com
+  categories:
+    - universe/utils
 - repo: debian_14
   subrepo: forky/main
   srcname: patch-hub
@@ -6,7 +46,7 @@
   visiblename: patch-hub
   version: 0.1.7
   origversion: 0.1.7-3
-  status: unique
+  status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
     - carl.keinath@gmail.com
@@ -20,7 +60,7 @@
   visiblename: patch-hub
   version: 0.1.7
   origversion: 0.1.7-3
-  status: unique
+  status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
     - carl.keinath@gmail.com
@@ -34,7 +74,7 @@
   visiblename: patch-hub
   version: 0.1.7
   origversion: 0.1.7-3
-  status: unique
+  status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
     - carl.keinath@gmail.com
@@ -48,40 +88,12 @@
   visiblename: patch-hub
   version: 0.1.7
   origversion: 0.1.7-3
-  status: unique
+  status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
     - carl.keinath@gmail.com
   categories:
     - utils
-- repo: raspbian_testing
-  subrepo: main
-  srcname: patch-hub
-  binnames:
-    - patch-hub
-  visiblename: patch-hub
-  version: 0.1.7
-  origversion: 0.1.7-3
-  status: unique
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - carl.keinath@gmail.com
-  categories:
-    - utils
-- repo: ubuntu_26_04
-  subrepo: resolute/universe
-  srcname: patch-hub
-  binnames:
-    - patch-hub
-  visiblename: patch-hub
-  version: 0.1.7
-  origversion: 0.1.7-1
-  status: unique
-  maintainers:
-    - pkg-rust-maintainers@alioth-lists.debian.net
-    - carl.keinath@gmail.com
-  categories:
-    - universe/utils
 - repo: ubuntu_26_10
   subrepo: stonking/universe
   srcname: patch-hub
@@ -90,7 +102,7 @@
   visiblename: patch-hub
   version: 0.1.7
   origversion: 0.1.7-3
-  status: unique
+  status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
     - carl.keinath@gmail.com
@@ -104,7 +116,7 @@
   visiblename: patch-hub
   version: 0.1.7
   origversion: 0.1.7-3
-  status: unique
+  status: newest
   maintainers:
     - pkg-rust-maintainers@alioth-lists.debian.net
     - carl.keinath@gmail.com
